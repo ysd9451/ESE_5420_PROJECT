@@ -1,0 +1,13 @@
+# Versions the results were produced and checked with (Python 3.14.4).
+# Other recent versions will probably work, but exact numbers can differ slightly
+# across scikit-learn / xgboost versions.
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib==3.11.1
+seaborn==0.13.2
+ucimlrepo==0.0.7
+jupyter==1.1.1
+ipykernel==7.3.0
