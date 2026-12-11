@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+# LaTeX build artefacts (paper/numbers*.tex and paper/draft.pdf are kept)
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.synctex.gz
